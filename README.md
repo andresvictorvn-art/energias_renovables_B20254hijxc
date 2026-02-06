@@ -1,1 +1,0 @@
-# energias_renovables_B20254hijxc
